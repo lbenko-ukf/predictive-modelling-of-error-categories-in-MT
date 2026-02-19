@@ -7,7 +7,7 @@ This repository contains source code for evaluation of machine translation using
 
 Munkova, D., Benkova, L., Munk, M., Benko, Ľ., & Hajek, P. (2025). From scores to insights: Predicting MT errors using reliable metrics and linguistic typology in slavic languages. MethodsX, 15, 103613. https://doi.org/10.1016/j.mex.2025.103613
 
-Munkova, D., Benkova, L., Munk, M., Benko, Ľ., & Hajek, P. (2025). Predictive Modeling of Error Categories in English-Slovak Machine Translation Using Automatic Evaluation Metrics. Machine Learning with Application (under review)
+Munkova, D., Benkova, L., Munk, M., Benko, Ľ., & Hajek, P. (2025). Predictive Modeling of Error Categories in English-Slovak Machine Translation Using Automatic Evaluation Metrics. Machine Learning with Application https://doi.org/10.1016/j.mlwa.2025.100810
 
 ## **Dataset**
 
